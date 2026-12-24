@@ -34,8 +34,8 @@ Hi, I'm Davi, a senior backend engineer based in Londrina, Brazil (UTC-3). At wo
   <picture><img src="https://raw.githubusercontent.com/daviaaze/daviaaze/main/assets/icons/nixos.svg" alt="NixOS" title="NixOS" width="36" height="36"></picture>
 </p>
 
-- At work: TypeScript, JavaScript, Node.js, C# and .NET, GraphQL · AWS (Lambda, EventBridge, Step Functions, SQS, SNS, DynamoDB, S3, ECS) · Kafka, RabbitMQ · PostgreSQL, MongoDB, Redis, SQL Server, Supabase · Docker, Pulumi, Terraform · New Relic, Datadog, Sentry, CloudWatch · React, Next.js, Vue, React Native
-- On my own machines: Linux, NixOS, Podman, Traefik, Headscale, Tailscale · Prometheus, Grafana, Loki, Tempo, OpenTelemetry, PostHog · GTK4, Hyprland
+- At work: TypeScript, JavaScript, Node.js, C# and .NET, GraphQL · AWS (Lambda, EventBridge, Step Functions, SQS, SNS, DynamoDB, S3, ECS) · Kafka, RabbitMQ · PostgreSQL, MongoDB, Redis, SQL Server, Supabase · Docker, Pulumi, Terraform · New Relic, Datadog, Sentry, CloudWatch, PostHog · React, Next.js, Vue, React Native
+- On my own machines: Rust · Linux, NixOS, Podman, Traefik, Nginx, Headscale, Tailscale · Prometheus, Grafana, Loki, Tempo, OpenTelemetry · GTK4, Hyprland
 
 ## Contact
 
