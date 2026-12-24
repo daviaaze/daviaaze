@@ -16,22 +16,22 @@ Hi, I'm Davi, a senior backend engineer based in Londrina, Brazil (UTC-3). At wo
 ## Tools
 
 <p>
-  <img src="https://raw.githubusercontent.com/daviaaze/daviaaze/main/assets/icons/typescript.svg" alt="TypeScript" title="TypeScript" width="36" height="36">&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/daviaaze/daviaaze/main/assets/icons/nodejs.svg" alt="Node.js" title="Node.js" width="36" height="36">&nbsp;&nbsp;
+  <picture><img src="https://raw.githubusercontent.com/daviaaze/daviaaze/main/assets/icons/typescript.svg" alt="TypeScript" title="TypeScript" width="36" height="36"></picture>&nbsp;&nbsp;
+  <picture><img src="https://raw.githubusercontent.com/daviaaze/daviaaze/main/assets/icons/nodejs.svg" alt="Node.js" title="Node.js" width="36" height="36"></picture>&nbsp;&nbsp;
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/daviaaze/daviaaze/main/assets/icons/amazonwebservices-dark.svg">
     <img src="https://raw.githubusercontent.com/daviaaze/daviaaze/main/assets/icons/amazonwebservices.svg" alt="AWS" title="AWS" width="36" height="36"></picture>&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/daviaaze/daviaaze/main/assets/icons/postgresql.svg" alt="PostgreSQL" title="PostgreSQL" width="36" height="36">&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/daviaaze/daviaaze/main/assets/icons/mongodb.svg" alt="MongoDB" title="MongoDB" width="36" height="36">&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/daviaaze/daviaaze/main/assets/icons/redis.svg" alt="Redis" title="Redis" width="36" height="36">&nbsp;&nbsp;
+  <picture><img src="https://raw.githubusercontent.com/daviaaze/daviaaze/main/assets/icons/postgresql.svg" alt="PostgreSQL" title="PostgreSQL" width="36" height="36"></picture>&nbsp;&nbsp;
+  <picture><img src="https://raw.githubusercontent.com/daviaaze/daviaaze/main/assets/icons/mongodb.svg" alt="MongoDB" title="MongoDB" width="36" height="36"></picture>&nbsp;&nbsp;
+  <picture><img src="https://raw.githubusercontent.com/daviaaze/daviaaze/main/assets/icons/redis.svg" alt="Redis" title="Redis" width="36" height="36"></picture>&nbsp;&nbsp;
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/daviaaze/daviaaze/main/assets/icons/apachekafka-dark.svg">
     <img src="https://raw.githubusercontent.com/daviaaze/daviaaze/main/assets/icons/apachekafka.svg" alt="Kafka" title="Kafka" width="36" height="36"></picture>&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/daviaaze/daviaaze/main/assets/icons/rabbitmq.svg" alt="RabbitMQ" title="RabbitMQ" width="36" height="36">&nbsp;&nbsp;
+  <picture><img src="https://raw.githubusercontent.com/daviaaze/daviaaze/main/assets/icons/rabbitmq.svg" alt="RabbitMQ" title="RabbitMQ" width="36" height="36"></picture>&nbsp;&nbsp;
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/daviaaze/daviaaze/main/assets/icons/newrelic-dark.svg">
     <img src="https://raw.githubusercontent.com/daviaaze/daviaaze/main/assets/icons/newrelic.svg" alt="New Relic" title="New Relic" width="36" height="36"></picture>&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/daviaaze/daviaaze/main/assets/icons/nixos.svg" alt="NixOS" title="NixOS" width="36" height="36">
+  <picture><img src="https://raw.githubusercontent.com/daviaaze/daviaaze/main/assets/icons/nixos.svg" alt="NixOS" title="NixOS" width="36" height="36"></picture>
 </p>
 
 - At work: TypeScript, JavaScript, Node.js, C# and .NET, GraphQL · AWS (Lambda, EventBridge, Step Functions, SQS, SNS, DynamoDB, S3, ECS) · Kafka, RabbitMQ · PostgreSQL, MongoDB, Redis, SQL Server, Supabase · Docker, Pulumi, Terraform · New Relic, Datadog, Sentry, CloudWatch · React, Next.js, Vue, React Native
