@@ -1,3 +1,5 @@
+English · [Português](README.pt-BR.md)
+
 Hi, I'm Davi, a senior backend engineer based in Londrina, Brazil (UTC-3). At work I build supplier and API integrations, event-driven systems and serverless backends on AWS with Node.js and TypeScript. My own machines run NixOS: I keep a homelab, maintain the desktop shell I use, and send fixes upstream when a tool I depend on breaks.
 
 ## Selected projects
